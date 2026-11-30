@@ -268,18 +268,22 @@
     {
       "id": "m14",
       "visible": true,
-      "nombre": "Integrante 14",
-      "especialidad": "Soporte y Mesa de Ayuda",
-      "email": "integrante14@ejemplo.com",
-      "telefono": "000-000-0000",
+      "nombre": "Erandi Adame Sandoval",
+      "especialidad": "Desarrollador de Software",
+      "email": "erandiadame7@gmail.com",
+      "telefono": "438-101-1894",
       "extras": [
         {
           "etiqueta": "Ubicación",
-          "valor": "Ciudad, País"
+          "valor": "Puruándiro, Michoacán"
+        },
+        {
+          "etiqueta": "Linkedin",
+          "valor": "https://www.linkedin.com/in/erandi-adame-sandoval-a22595453/"
         }
       ],
       "portafolio": "",
-      "foto": "",
+      "foto": "assets/uploads/erandi-adame-sandoval-mx3uxe4l.jpg",
       "fotoPos": 30
     },
     {
