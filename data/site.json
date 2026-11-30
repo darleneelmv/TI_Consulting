@@ -82,14 +82,14 @@
     {
       "id": "m04",
       "visible": true,
-      "nombre": "Integrante 04",
+      "nombre": "Jose Esteban Ramirez Armenta",
       "especialidad": "Ciencia de Datos",
       "email": "integrante04@ejemplo.com",
-      "telefono": "000-000-0000",
+      "telefono": "+52 4437124876",
       "extras": [
         {
           "etiqueta": "Ubicación",
-          "valor": "Ciudad, País"
+          "valor": "Puruándiro Michoacán, México"
         }
       ],
       "portafolio": "",
