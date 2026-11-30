@@ -145,10 +145,14 @@
         {
           "etiqueta": "Ubicación",
           "valor": "Michoacán, MX"
+        },
+        {
+          "etiqueta": "Linkedln",
+          "valor": "www.linkedin.com/in/perla-jazmín-calderón-i-184306447"
         }
       ],
-      "portafolio": "",
-      "foto": "assets/uploads/perla-jazmin-calderon-ibarra-mx3sr29p.jpg",
+      "portafolio": "https://perlajci.github.io/portafolio-perla/",
+      "foto": "assets/uploads/perla-jazmin-calderon-ibarra-mx3sh94f.jpg",
       "fotoPos": 30
     },
     {
