@@ -116,19 +116,23 @@
     {
       "id": "m06",
       "visible": true,
-      "nombre": "Integrante 06",
-      "especialidad": "Redes e Infraestructura",
-      "email": "integrante06@ejemplo.com",
-      "telefono": "000-000-0000",
+      "nombre": "Grisleidy Ceballos Alfaro",
+      "especialidad": "Desarrollador de software",
+      "email": "grisialfaro4@gmail.com",
+      "telefono": "4381116351",
       "extras": [
         {
           "etiqueta": "Ubicación",
-          "valor": "Ciudad, País"
+          "valor": "Angamacutiro, Michoacán"
+        },
+        {
+          "etiqueta": "Linkedln",
+          "valor": "www.linkedin.com/in/grisleidy-ceballos-alfaro-4a361436a"
         }
       ],
       "portafolio": "",
-      "foto": "",
-      "fotoPos": 30
+      "foto": "assets/uploads/grisleidy-ceballos-alfaro-mx3mwc4j.jpg",
+      "fotoPos": 15
     },
     {
       "id": "m07",
