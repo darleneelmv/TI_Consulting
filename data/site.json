@@ -171,19 +171,19 @@
     {
       "id": "m09",
       "visible": true,
-      "nombre": "Integrante 09",
-      "especialidad": "Gestión de Proyectos TI",
-      "email": "integrante09@ejemplo.com",
-      "telefono": "000-000-0000",
+      "nombre": "Isidro Moreno Diaz",
+      "especialidad": "Desarrolo de Software",
+      "email": "isidromorenodiaz123@gmail.com",
+      "telefono": "438-107-2392",
       "extras": [
         {
           "etiqueta": "Ubicación",
-          "valor": "Ciudad, País"
+          "valor": "Puruándiro, México"
         }
       ],
       "portafolio": "",
-      "foto": "",
-      "fotoPos": 30
+      "foto": "assets/uploads/integrante-09-mx3ot5ni.jpg",
+      "fotoPos": 0
     },
     {
       "id": "m10",
