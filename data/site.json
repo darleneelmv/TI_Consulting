@@ -188,19 +188,19 @@
     {
       "id": "m10",
       "visible": true,
-      "nombre": "Integrante 10",
-      "especialidad": "QA & Testing",
-      "email": "integrante10@ejemplo.com",
-      "telefono": "000-000-0000",
+      "nombre": "Luis Angel Anguiano Pineda",
+      "especialidad": "Desarrollo de Software",
+      "email": "angel_anguiano_2002@outlook.com",
+      "telefono": "438-112-1886",
       "extras": [
         {
-          "etiqueta": "Ubicación",
-          "valor": "Ciudad, País"
+          "etiqueta": "Puruándiro Michoacán",
+          "valor": "México"
         }
       ],
       "portafolio": "",
-      "foto": "",
-      "fotoPos": 30
+      "foto": "assets/uploads/luis-angel-anguiano-pineda-mx3ppi69.jpg",
+      "fotoPos": 34
     },
     {
       "id": "m11",
