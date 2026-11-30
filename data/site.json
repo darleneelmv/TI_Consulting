@@ -183,9 +183,13 @@
         {
           "etiqueta": "Ubicación",
           "valor": "Puruándiro, México"
+        },
+        {
+          "etiqueta": "Linkedln",
+          "valor": "https://www.linkedin.com/in/isidro-moreno-diaz-9112a1453/"
         }
       ],
-      "portafolio": "",
+      "portafolio": "https://junior-1030.github.io/",
       "foto": "assets/uploads/isidro-moreno-diaz-mx3q1cda.jpg",
       "fotoPos": 0
     },
