@@ -226,18 +226,22 @@
     {
       "id": "m12",
       "visible": true,
-      "nombre": "Integrante 12",
-      "especialidad": "Desarrollo Móvil",
-      "email": "integrante12@ejemplo.com",
-      "telefono": "000-000-0000",
+      "nombre": "Marlene Ledesma Navarrete",
+      "especialidad": "Desarrollo y  Diseño de Software",
+      "email": "ledesmamarlene463@gmail.com",
+      "telefono": "4381149591",
       "extras": [
         {
           "etiqueta": "Ubicación",
-          "valor": "Ciudad, País"
+          "valor": "Puruándiro,Michoacán"
+        },
+        {
+          "etiqueta": "linkedin",
+          "valor": "www.linkedin.com/in/marlene-ledesma-navarrete-191281433"
         }
       ],
       "portafolio": "",
-      "foto": "",
+      "foto": "assets/uploads/marlene-ledesma-navarrete-mx3rw0z6.jpg",
       "fotoPos": 30
     },
     {
