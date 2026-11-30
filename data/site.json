@@ -273,18 +273,18 @@
     {
       "id": "m15",
       "visible": true,
-      "nombre": "Integrante 15",
-      "especialidad": "Consultoría Estratégica",
-      "email": "integrante15@ejemplo.com",
-      "telefono": "000-000-0000",
+      "nombre": "Metzi Maria Arevalo Villavicencio",
+      "especialidad": "Diseño Web, Desarrollo Software",
+      "email": "ametzimaria@gmail.com",
+      "telefono": "4361496198",
       "extras": [
         {
           "etiqueta": "Ubicación",
-          "valor": "Ciudad, País"
+          "valor": "Panindicuaro, Michoacan"
         }
       ],
-      "portafolio": "",
-      "foto": "",
+      "portafolio": "https://ametzimaria-a11y.github.io/portafolio-metzi/",
+      "foto": "assets/uploads/metzi-maria-arevalo-villavicencio-mx3ou903.jpg",
       "fotoPos": 30
     }
   ]
