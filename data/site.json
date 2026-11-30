@@ -205,18 +205,22 @@
     {
       "id": "m11",
       "visible": true,
-      "nombre": "Integrante 11",
-      "especialidad": "Bases de Datos",
-      "email": "integrante11@ejemplo.com",
-      "telefono": "000-000-0000",
+      "nombre": "Rosa María García García ",
+      "especialidad": "Ciberseguridad y Redes",
+      "email": "rosa20401garcia@gmail.com",
+      "telefono": "+52 438 102 0142",
       "extras": [
         {
           "etiqueta": "Ubicación",
-          "valor": "Ciudad, País"
+          "valor": "Puruándiro, Michoacán "
+        },
+        {
+          "etiqueta": "LinkedIn",
+          "valor": "https://www.linkedin.com/in/rosa-garcia-5a493a313/"
         }
       ],
       "portafolio": "",
-      "foto": "",
+      "foto": "assets/uploads/rosa-maria-garcia-garcia-mx3qhsq4.jpg",
       "fotoPos": 30
     },
     {
