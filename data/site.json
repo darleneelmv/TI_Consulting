@@ -155,7 +155,7 @@
       "id": "m08",
       "visible": true,
       "nombre": "Fernando Jose Garcilazo Magaña",
-      "especialidad": "Inteligencia Artificial",
+      "especialidad": "Desarrollo software",
       "email": "judelizowski694@gmail.com",
       "telefono": "436-114-89-96",
       "extras": [
@@ -164,7 +164,7 @@
           "valor": "Puruandiro,Michoacan"
         }
       ],
-      "portafolio": "",
+      "portafolio": "https://fergm08.github.io/fernandgm.github.io/",
       "foto": "assets/uploads/integrante-08-mx3o00br.jpg",
       "fotoPos": 61
     },
