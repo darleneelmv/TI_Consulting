@@ -255,17 +255,17 @@
     {
       "id": "m13",
       "visible": true,
-      "nombre": "Integrante 13",
-      "especialidad": "Transformación Digital",
-      "email": "integrante13@ejemplo.com",
-      "telefono": "000-000-0000",
+      "nombre": "José Emiliano Pichardo Delgado",
+      "especialidad": "Full-Stack",
+      "email": "emilianopichardo90@gmail.com",
+      "telefono": "4381246433",
       "extras": [
         {
           "etiqueta": "Ubicación",
           "valor": "Ciudad, País"
         }
       ],
-      "portafolio": "",
+      "portafolio": "https://emiliano2704.github.io/#proyectos",
       "foto": "assets/uploads/integrante-13-mx3r0uvd.jpg",
       "fotoPos": 30
     },
